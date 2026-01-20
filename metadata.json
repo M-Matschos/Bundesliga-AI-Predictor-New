@@ -1,0 +1,7 @@
+{
+  "name": "Bundesliga AI Predictor",
+  "description": "Advanced predictive analysis system for Bundesliga matches featuring Explainable AI (SHAP), Dixon-Coles logic, and Squad Value Impact analysis.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
